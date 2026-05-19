@@ -1,0 +1,7 @@
+breakpoint set --name _NSDetectedLayoutRecursion
+breakpoint command add 1 \
+  -o "bt" \
+  -o "thread backtrace all" \
+  -o "frame variable" \
+  -o "expr -l objc++ -O -- (id)[NSApp currentEvent]" \
+  -o "expr -l objc++ -O -- (id)[NSApp keyWindow]"

@@ -1,0 +1,38 @@
+name: LovelyBar
+
+options:
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: 6.0
+    MACOSX_DEPLOYMENT_TARGET: 26.0
+    PRODUCT_BUNDLE_IDENTIFIER: com.lovelybar.app
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    GENERATE_INFOPLIST_FILE: "YES"
+    INFOPLIST_KEY_CFBundleDisplayName: LovelyBar
+    INFOPLIST_KEY_LSUIElement: "YES"
+    INFOPLIST_KEY_NSPrincipalClass: NSApplication
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 0.1.0
+    SWIFT_EMIT_LOC_STRINGS: "NO"
+
+targets:
+  LovelyBar:
+    type: application
+    platform: macOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: Sources/LovelyBar
+    settings:
+      base:
+        PRODUCT_NAME: LovelyBar
+
+schemes:
+  LovelyBar:
+    build:
+      targets:
+        LovelyBar: all
+    run:
+      config: Debug
